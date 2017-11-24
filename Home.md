@@ -1,0 +1,7 @@
+Welcome to the QWENCH RP Generic Server
+
+You will find information on this wiki for installing, configuring and using QWENCH Generic Server. QWENCH is a foundation that allows you to quickly deploy and configure an RP server on the ARMA game.
+
+The one offers the most basic features namely:
+- a mysql database manager using extDB3
+- a message bus that allows all customers to exchange more simply with the server.
